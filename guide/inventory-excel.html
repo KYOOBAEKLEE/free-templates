@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>작은 가게 재고관리, 프로그램 말고 엑셀 한 장으로 하는 법</title>
+<meta name="description" content="작은 가게 재고관리를 엑셀 한 장으로: 입출고 기록, 현재재고 SUMIFS, 안전재고 발주 알림. 무료 체험판 포함.">
+<link rel="canonical" href="https://kyoobaeklee.github.io/free-templates/guide/inventory-excel.html">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#222;line-height:1.7}
+h1{font-size:1.5rem}code{background:#f3f3f3;padding:1px 4px;border-radius:4px;font-size:.9em}
+.btn{display:inline-block;background:#1a7f5a;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:bold}
+nav,footer{color:#666;font-size:.9rem}footer{margin-top:40px}
+</style>
+</head>
+<body>
+<nav><a href="../">무료 엑셀 서식</a> › 사용 안내</nav>
+<h1>작은 가게 재고관리, 프로그램 말고 엑셀 한 장으로 하는 법</h1>
+<p>동네 가게나 스마트스토어를 혼자 운영하면 재고관리는 늘 뒤로 밀립니다. 그러다 잘 팔리는 물건이 갑자기 품절되거나, 창고에 안 팔리는 물건이 쌓여 있는 걸 뒤늦게 압니다. 비싼 재고관리 프로그램까지는 부담스럽고, 수첩은 금방 엉망이 되죠.</p>
+<h2>1. 작은 가게 재고관리의 세 가지 규칙</h2>
+<ol>
+<li><strong>상품 목록은 한 번만 만든다.</strong> 상품코드, 이름, 매입가, 판매가, 처음 재고만 적어 두면 됩니다.</li>
+<li><strong>매일 적는 건 입고·출고 한 줄씩.</strong> 날짜, 입고/출고, 상품코드, 수량. 이게 전부입니다.</li>
+<li><strong>상품마다 &#x27;안전재고&#x27;를 정한다.</strong> 이 숫자 아래로 떨어지면 발주할 때라는 신호입니다. 품절을 막는 가장 쉬운 방법입니다.</li>
+</ol>
+<h2>2. 왜 엑셀(또는 구글시트)인가</h2>
+<ul>
+<li>월 사용료가 없습니다.</li>
+<li>구글시트로 열면 매장 휴대폰에서 바로 입력하고, 사장님은 집에서 같은 파일을 봅니다.</li>
+<li>매크로(VBA) 없이 기본 함수만 쓰면 맥·휴대폰에서도 보안 경고 없이 열립니다.</li>
+</ul>
+<h2>3. 직접 만드는 법 (무료)</h2>
+<ol>
+<li>[상품] 시트: <code>상품코드 | 상품명 | 매입가 | 판매가 | 기초재고 | 안전재고</code></li>
+<li>[입출고] 시트: <code>날짜 | 구분(입고/출고) | 상품코드 | 수량</code></li>
+<li>[상품] 시트에 현재재고를 <code>기초재고 + SUMIFS(수량, 상품코드, 이 코드, 구분, &quot;입고&quot;) - SUMIFS(수량, 상품코드, 이 코드, 구분, &quot;출고&quot;)</code>로 구합니다.</li>
+<li>옆 칸에 <code>IF(현재재고 &lt;= 안전재고, &quot;발주필요&quot;, &quot;정상&quot;)</code>을 넣고, 조건부 서식으로 빨갛게 칠하면 끝입니다.</li>
+</ol>
+<h2>4. 만들기 귀찮다면</h2>
+<p>위 구조를 완성해 둔 <strong>소상공인 재고관리·입출고 엑셀</strong>을 직접 만들어 판매하고 있습니다. 이 글을 쓴 제가 만든 상품입니다.</p>
+<ul>
+<li>입출고 시트에 날짜·구분·코드·수량만 적으면 상품명·단가·금액이 자동으로 채워집니다.</li>
+<li>현재재고와 재고금액이 자동 계산되고, 안전재고 이하이면 &#x27;발주필요&#x27;로 빨갛게 표시됩니다.</li>
+<li>월별 매출·매출원가·매출이익과 이번 달 요약 대시보드가 있습니다.</li>
+<li>매크로 없이 기본 함수만 써서 엑셀·구글시트·휴대폰 모두 동작합니다.</li>
+<li>가격 10,000원</li>
+</ul>
+<p>먼저 써 보고 결정하셔도 됩니다. 무료 체험판을 아래 페이지에서 받을 수 있어요: 재고관리_무료체험판.xlsx (재고·발주필요 표시는 그대로, 월별 매출·이익 분석만 빠진 버전)</p>
+<p>체험판 받기: <a href="https://kyoobaeklee.github.io/free-templates/">https://kyoobaeklee.github.io/free-templates/</a></p>
+<p>재고관리는 완벽하게 하는 것보다 매일 한 줄씩 꾸준히 적는 게 이깁니다. 오늘 들어온 물건부터 적어 보세요.</p>
+<p><a class="btn" href="../">무료 서식 3종 받기</a></p>
+<p>다른 안내 글: <a href="budget-excel.html">2027년 가계부, 앱 말고 엑셀로 쓰면 좋은 이유와 쓰는 법</a> · <a href="calendar-2027-excel.html">2027년 공휴일·연휴 정리와 엑셀 달력으로 일정 관리하는 법</a></p>
+<footer>글과 서식 모두 직접 만들었습니다. 이 페이지는 방문 기록이나 개인정보를 수집하지 않습니다.</footer>
+</body>
+</html>

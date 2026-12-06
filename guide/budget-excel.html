@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027년 가계부, 앱 말고 엑셀로 쓰면 좋은 이유와 쓰는 법</title>
+<meta name="description" content="가계부를 오래 쓰는 세 가지 규칙과 SUMIFS로 엑셀·구글시트 가계부를 직접 만드는 법. 무료 체험판 포함.">
+<link rel="canonical" href="https://kyoobaeklee.github.io/free-templates/guide/budget-excel.html">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#222;line-height:1.7}
+h1{font-size:1.5rem}code{background:#f3f3f3;padding:1px 4px;border-radius:4px;font-size:.9em}
+.btn{display:inline-block;background:#1a7f5a;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:bold}
+nav,footer{color:#666;font-size:.9rem}footer{margin-top:40px}
+</style>
+</head>
+<body>
+<nav><a href="../">무료 엑셀 서식</a> › 사용 안내</nav>
+<h1>2027년 가계부, 앱 말고 엑셀로 쓰면 좋은 이유와 쓰는 법</h1>
+<p>새해가 되면 가계부 앱을 깔았다가 2월쯤 그만두는 분이 많습니다. 저도 그랬습니다. 오래 못 가는 이유는 대개 두 가지였습니다. 입력할 게 너무 많거나, 매달 새로 정리해야 해서 귀찮거나.</p>
+<h2>1. 가계부를 오래 쓰는 세 가지 규칙</h2>
+<ol>
+<li><strong>입력은 날짜와 금액만.</strong> 메모까지 꼼꼼히 적으려 하면 사흘을 못 갑니다.</li>
+<li><strong>카테고리는 10개 안팎.</strong> 식비, 교통, 주거·통신, 생활용품, 의료, 문화, 경조사, 저축 정도면 충분합니다.</li>
+<li><strong>예산은 카테고리마다 한 번만 정하기.</strong> 매일 볼 숫자는 &quot;이번 달 식비가 얼마 남았나&quot; 하나면 됩니다.</li>
+</ol>
+<h2>2. 왜 엑셀(또는 구글시트)인가</h2>
+<ul>
+<li>구독료나 광고가 없습니다.</li>
+<li>내 데이터가 내 파일에 남습니다. 앱 서비스가 종료돼도 상관없습니다.</li>
+<li>구글시트로 열면 휴대폰에서도 입력하고, 배우자와 같은 파일을 함께 볼 수 있습니다.</li>
+</ul>
+<h2>3. 엑셀 가계부 직접 만드는 법 (무료)</h2>
+<ol>
+<li>시트 하나에 <code>날짜 | 구분(수입/지출) | 카테고리 | 금액 | 메모</code> 열을 만듭니다.</li>
+<li>다른 시트에 카테고리별 월 합계를 <code>SUMIFS(금액, 카테고리, &quot;식비&quot;, 날짜, &quot;&gt;=&quot;&amp;월초, 날짜, &quot;&lt;=&quot;&amp;월말)</code> 형태로 구합니다.</li>
+<li>예산 칸을 옆에 두고 <code>예산 - 합계</code>로 남은 금액을 보여 주면 끝입니다.</li>
+<li>팁: 매달 시트를 복사하지 말고, 한 시트에 계속 적고 월별 합계만 날짜 조건으로 나누세요. 그래야 12월까지 갑니다.</li>
+</ol>
+<h2>4. 만들기 귀찮다면</h2>
+<p>위 구조를 그대로 완성해 둔 <strong>만년형 가계부(엑셀·구글시트)</strong>를 직접 만들어 판매하고 있습니다. 이 글을 쓴 제가 만든 상품입니다.</p>
+<ul>
+<li>내역 시트에 날짜·금액만 적으면 월별결산(1~12월)과 대시보드가 자동으로 채워집니다.</li>
+<li>매월 시트 복사가 필요 없습니다. [설정]에서 연도만 바꾸면 내년에도 그대로 씁니다.</li>
+<li>매크로 없이 기본 함수만 써서 엑셀과 구글시트 모두에서 동작합니다.</li>
+<li>가격 10,000원</li>
+</ul>
+<p>먼저 써 보고 결정하셔도 됩니다. 무료 체험판을 아래 페이지에서 받을 수 있어요: 가계부_무료체험판.xlsx (대시보드만 빠진 버전)</p>
+<p>체험판 받기: <a href="https://kyoobaeklee.github.io/free-templates/">https://kyoobaeklee.github.io/free-templates/</a></p>
+<p>직접 만들든 템플릿을 쓰든, 중요한 건 1월 첫 주에 시작해서 3월까지 버티는 것입니다. 올해는 꼭 12월까지 가 보세요.</p>
+<p><a class="btn" href="../">무료 서식 3종 받기</a></p>
+<p>다른 안내 글: <a href="calendar-2027-excel.html">2027년 공휴일·연휴 정리와 엑셀 달력으로 일정 관리하는 법</a> · <a href="inventory-excel.html">작은 가게 재고관리, 프로그램 말고 엑셀 한 장으로 하는 법</a></p>
+<footer>글과 서식 모두 직접 만들었습니다. 이 페이지는 방문 기록이나 개인정보를 수집하지 않습니다.</footer>
+</body>
+</html>
