@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>경조사비 정리 엑셀 무료: 축의금·조의금 받은 돈과 보낸 돈 한 장에 기록하기</title>
+<meta name="description" content="경조사비 정리 엑셀 무료: 축의금·조의금 받은 돈과 보낸 돈 기록하는 법, 이름만 적으면 그 사람과 주고받은 금액·차액이 SUMIFS로 나오는 장부, 연도별·경조사별 합계. 엑셀·구글시트용 무료 경조사비 장부.">
+<link rel="canonical" href="https://kyoobaeklee.github.io/free-templates/guide/family-events-ledger.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="경조사비 정리 엑셀 무료: 축의금·조의금 받은 돈과 보낸 돈 한 장에 기록하기">
+<meta property="og:description" content="경조사비 정리 엑셀 무료: 축의금·조의금 받은 돈과 보낸 돈 기록하는 법, 이름만 적으면 그 사람과 주고받은 금액·차액이 SUMIFS로 나오는 장부, 연도별·경조사별 합계. 엑셀·구글시트용 무료 경조사비 장부.">
+<meta property="og:url" content="https://kyoobaeklee.github.io/free-templates/guide/family-events-ledger.html">
+<meta property="og:image" content="https://kyoobaeklee.github.io/free-templates/img/budget.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;color:#222;line-height:1.7}
+h1{font-size:1.5rem}code{background:#f3f3f3;padding:1px 4px;border-radius:4px;font-size:.9em}
+.btn{display:inline-block;background:#1a7f5a;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:bold}
+nav,footer{color:#666;font-size:.9rem}footer{margin-top:40px}
+</style>
+</head>
+<body>
+<nav><a href="../">무료 엑셀 서식</a> › 사용 안내</nav>
+<h1>경조사비 정리 엑셀 무료: 축의금·조의금 받은 돈과 보낸 돈 한 장에 기록하기</h1>
+<p>&quot;그 친구 결혼식 때 얼마 냈더라?&quot;, &quot;우리 결혼식 때 그분이 얼마 하셨지?&quot; 경조사 연락을 받을 때마다 방명록과 계좌 내역을 뒤지게 됩니다. 이 글은 축의금·조의금을 받은 돈과 보낸 돈으로 나눠 기록하는 법과, 이름만 적으면 그 사람과 주고받은 금액이 바로 나오는 무료 경조사비 장부 엑셀을 소개합니다.</p>
+<h2>1. 경조사비 장부에 꼭 적을 7가지</h2>
+<table style="border-collapse:collapse">
+<tr><th style="border:1px solid #ddd;padding:4px 10px">칸</th><th style="border:1px solid #ddd;padding:4px 10px">적는 법</th><th style="border:1px solid #ddd;padding:4px 10px">예시</th></tr>
+<tr><td style="border:1px solid #ddd;padding:4px 10px">날짜</td><td style="border:1px solid #ddd;padding:4px 10px">경조사 당일</td><td style="border:1px solid #ddd;padding:4px 10px">2026-05-23</td></tr>
+<tr><td style="border:1px solid #ddd;padding:4px 10px">이름</td><td style="border:1px solid #ddd;padding:4px 10px">매번 똑같이 (별명·호칭 말고 실명)</td><td style="border:1px solid #ddd;padding:4px 10px">김민수</td></tr>
+<tr><td style="border:1px solid #ddd;padding:4px 10px">관계</td><td style="border:1px solid #ddd;padding:4px 10px">가족·친척 / 친구 / 직장 / 지인 / 기타</td><td style="border:1px solid #ddd;padding:4px 10px">친구</td></tr>
+<tr><td style="border:1px solid #ddd;padding:4px 10px">경조사</td><td style="border:1px solid #ddd;padding:4px 10px">결혼 / 장례 / 돌·출산 / 생일·회갑 / 집들이·개업 / 기타</td><td style="border:1px solid #ddd;padding:4px 10px">결혼</td></tr>
+<tr><td style="border:1px solid #ddd;padding:4px 10px">구분</td><td style="border:1px solid #ddd;padding:4px 10px">받음 / 보냄</td><td style="border:1px solid #ddd;padding:4px 10px">받음</td></tr>
+<tr><td style="border:1px solid #ddd;padding:4px 10px">금액</td><td style="border:1px solid #ddd;padding:4px 10px">숫자만</td><td style="border:1px solid #ddd;padding:4px 10px">100000</td></tr>
+<tr><td style="border:1px solid #ddd;padding:4px 10px">메모</td><td style="border:1px solid #ddd;padding:4px 10px">누구의 경조사였는지, 식사 여부</td><td style="border:1px solid #ddd;padding:4px 10px">내 결혼식</td></tr>
+</table>
+<ul>
+<li><strong>이름을 똑같이 적는 것</strong>이 가장 중요합니다. &#x27;민수&#x27;, &#x27;김민수&#x27;, &#x27;민수(대학)&#x27;처럼 섞어 쓰면 사람별 합계가 나뉩니다. 동명이인은 &#x27;김민수(회사)&#x27;처럼 한 번 정한 이름을 계속 씁니다.</li>
+<li>내 결혼식처럼 한꺼번에 받은 돈은 방명록이나 축의금 봉투를 보고 한 사람에 한 줄씩 옮겨 적습니다. 처음 한 번만 하면 이후에는 경조사가 있을 때 한 줄씩 늘어납니다.</li>
+<li>계좌로 보낸 돈은 은행 앱 이체 내역 메모에 이름이 남아 있어 옮기기 쉽습니다.</li>
+</ul>
+<h2>2. 이름만 적으면 주고받은 돈이 나오게 (SUMIFS)</h2>
+<p>엑셀 기록 시트가 A~G열(날짜·이름·관계·경조사·구분·금액·메모)이라면, 다른 칸에 이름을 적고 아래 식을 넣으면 됩니다.</p>
+<ul>
+<li>받은 돈: <code>=SUMIFS(F:F, B:B, &quot;김민수&quot;, E:E, &quot;받음&quot;)</code></li>
+<li>보낸 돈: <code>=SUMIFS(F:F, B:B, &quot;김민수&quot;, E:E, &quot;보냄&quot;)</code></li>
+<li>차액: 받은 돈 − 보낸 돈. 양수면 내가 받은 쪽이 더 많다는 뜻입니다.</li>
+</ul>
+<p>무료 장부에는 기록 줄마다 &#x27;이 사람에게 받은 돈·보낸 돈·차액&#x27;이 자동으로 붙고, [사람 찾기·합계] 시트에 이름을 적으면 받은 돈·보낸 돈·기록 수가 바로 나옵니다. 구글시트에서도 같은 식이 그대로 동작합니다.</p>
+<h2>3. 1년에 경조사비로 얼마 나가는지 보기</h2>
+<p>경조사비는 매달 나가는 돈이 아니라서 가계부에서 &#x27;갑자기 큰 지출&#x27;로 보이기 쉽습니다. 장부의 연도별 합계를 보면 1년에 보내는 돈이 대략 얼마인지 알 수 있고, 그 금액을 12로 나눠 매달 따로 떼어 두면 결혼 시즌에 생활비가 흔들리지 않습니다.</p>
+<ul>
+<li>무료 장부의 [사람 찾기·합계] 시트에 2024~2028년 연도별 받은 돈·보낸 돈과 경조사 종류별 합계·보낸 횟수가 자동으로 나옵니다.</li>
+<li>가계부에서는 경조사비를 <strong>변동지출</strong>의 &#x27;경조사비&#x27; 항목으로 넣습니다. 어디에 넣을지 헷갈리는 지출은 &quot;가계부 항목 분류표&quot; 글에 정리해 두었습니다.</li>
+<li>매달 떼어 둘 돈은 &quot;월급 통장 쪼개기&quot; 글의 비상금·예비비 통장에 함께 두면 편합니다.</li>
+</ul>
+<h2>4. 금액을 정할 때 장부를 쓰는 법</h2>
+<p>얼마를 내야 하는지에 정답은 없습니다. 다만 장부가 있으면 판단이 쉬워집니다.</p>
+<ul>
+<li><strong>받은 적이 있는 사람</strong>: 장부에서 그 사람에게 받은 금액부터 확인합니다. 받은 만큼 돌려주는 것을 기본으로 생각하는 사람이 많습니다.</li>
+<li><strong>처음 내는 사람</strong>: 같은 관계(친구·직장)에서 최근에 보낸 금액을 장부에서 필터로 모아 보고 비슷하게 맞춥니다.</li>
+<li><strong>식사·참석 여부</strong>: 메모 칸에 적어 두면 다음에 비슷한 상황에서 참고가 됩니다.</li>
+</ul>
+<h2>5. 무료 경조사비 장부 받기</h2>
+<p>무료 서식 사이트에서 &#x27;경조사비 장부&#x27;를 받으세요. 설치나 가입은 필요 없고, 엑셀과 구글시트에서 열립니다.</p>
+<ul>
+<li>[경조사 기록] 시트: 노란 칸만 적으면 됩니다. 관계·경조사·구분은 목록에서 고르고, 줄마다 그 사람과 주고받은 돈·차액이 자동 계산됩니다. 예시 6줄은 지우고 쓰세요.</li>
+<li>[사람 찾기·합계] 시트: 이름으로 찾기, 연도별·경조사 종류별 합계.</li>
+<li>예시 데이터로 합계가 맞는지 자동 검사한 파일입니다.</li>
+</ul>
+<p>경조사비를 포함한 한 달 지출 전체를 보고 싶다면 같은 사이트의 무료 가계부 체험판을 함께 쓰세요. 날짜·항목·금액만 적으면 항목별 합계와 예산 대비 남은 돈이 자동으로 나옵니다. 이 사이트의 서식과 글은 모두 직접 만들었습니다.</p>
+<p><a class="btn" href="../">무료 서식 9종 받기</a></p>
+<p>다른 안내 글: <a href="budget-excel.html">2027년 가계부, 앱 말고 엑셀로 쓰면 좋은 이유와 쓰는 법</a> · <a href="calendar-2027-excel.html">2027년 공휴일·연휴 정리와 엑셀 달력으로 일정 관리하는 법</a> · <a href="inventory-excel.html">작은 가게 재고관리, 프로그램 말고 엑셀 한 장으로 하는 법</a> · <a href="google-sheets-budget.html">구글시트 가계부 무료 양식, 휴대폰에서 쓰는 법 (2027)</a> · <a href="budget-categories.html">가계부 항목 분류표: 고정지출·변동지출·저축 나누는 법 (2027 새해용)</a> · <a href="salary-account-split.html">월급 통장 쪼개기: 통장 4개 나누는 법과 월급별 예산 금액표 (2027 새해용)</a> · <a href="margin-profit-excel.html">마진율 계산 엑셀: 원가에 30% 붙이면 왜 30%가 안 남을까 (월별 매출이익까지)</a> · <a href="savings-52week-2027.html">2027 52주 적금 표: 주차별 금액·입금일 정리와 무료 엑셀</a> · <a href="calendar-2027-print-pdf.html">2027 달력 인쇄용 PDF 무료: 공휴일 24일 표시 (노동절·제헌절 반영, A4 가로 13쪽)</a> · <a href="subscription-tracker.html">구독료 정리 엑셀 무료: 매달 나가는 구독 한눈에 보고 해지 후보 찾기</a> · <a href="year-end-review-2026.html">2026 연말 결산 엑셀 무료: 1년 지출 정리하고 2027 월 예산 정하기</a> · <a href="annual-leave-2027.html">2027 연차 계획표 엑셀 무료: 연휴 꿀조합 10개와 남은 연차 자동 계산</a></p>
+<footer>글과 서식 모두 직접 만들었습니다. 이 페이지는 방문 기록이나 개인정보를 수집하지 않습니다.</footer>
+</body>
+</html>
